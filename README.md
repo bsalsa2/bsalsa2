@@ -1,5 +1,5 @@
 ## Hi there 👋
-## I’m currently working on varn
+## I’m currently building [Moozy](https://bsalsa2.github.io/moozy/), per-animal health baselines for pets and small farms. [Join the waitlist](https://bsalsa2.github.io/moozy/#waitlist) · [@trymoozy](https://instagram.com/trymoozy)
 ## How to reach me: bradensalcetti@icloud.com OR 3018023049
 
 <!--
